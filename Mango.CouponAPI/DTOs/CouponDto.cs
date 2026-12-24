@@ -1,0 +1,12 @@
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace Mango.CouponAPI.DTOs
+{
+    public class CouponDto
+    {
+        public int CouponId { get; set; }
+        public string CouponCode { get; set; } = string.Empty;
+        public double DiscountedAmount { get; set; }
+        public int MinAmount { get; set; }
+    }
+}
